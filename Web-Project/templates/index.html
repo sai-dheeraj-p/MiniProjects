@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>welcome to the webpage</title>
+
+</head>
+<body>
+<h1><b>Hello {{ name }}</b></h1>
+<h1>Welcome to my webpage</h1>
+<p>this is a webpage. welcome.</p>
+<form action="/" method="POST">
+    <input type="text" name="city" required>
+    <button type="Submit">Submit</button>
+</form>
+{% if error %}
+    <p>{{ error }}</p>
+{% endif %}
+{% if weather %}
+    <h1>{{ weather['name'] }} Weather</h1>
+
+    <p>Temperature: {{ weather['main']['temp'] }} °C</p>
+    <p>Humidity: {{ weather['main']['humidity'] }} %</p>
+    <p>Wind Speed: {{ weather['wind']['speed'] }} m/s</p>
+    <p>Description: {{ weather['weather'][0]['description'] }}</p>
+{% endif %}
+</body>
+</html>

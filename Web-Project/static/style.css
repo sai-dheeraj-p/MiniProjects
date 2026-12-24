@@ -1,0 +1,58 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base styles */
+body {
+    min-height: 100vh;
+    padding: 2rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+
+    background: #333;
+    color: whitesmoke;
+
+    font-family: system-ui, sans-serif;
+    font-size: 1.5rem;
+}
+
+/* Form elements */
+input,
+button {
+    padding: 0.8rem 1rem;
+    border: none;
+    border-radius: 8px;
+
+    font: inherit;
+}
+
+/* Input */
+input {
+    background: #222;
+    color: whitesmoke;
+    outline: 2px solid transparent;
+    transition: outline-color 0.2s ease;
+}
+
+input:focus {
+    outline-color: #888;
+}
+
+/* Button */
+button {
+    background: whitesmoke;
+    color: #222;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #ccc;
+}
