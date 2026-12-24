@@ -21,3 +21,7 @@ zelda.deposit_money(100)
 zelda.withdraw_money(100)
 zelda.withdraw_money(100000)
 zelda.transfer_money(kirby,1000000)
+a1="-"*79
+print(a1)
+sangeetha=SavingAccount("sang",500000)
+sang.get_balance()
